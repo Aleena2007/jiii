@@ -246,18 +246,18 @@ To test the app:
 ## 📸 Screenshots
 
 *Screenshots section — add 3+ images of:*
-- Login page
-- Home page with problems
-- Problem detail page
-- Claims page
-- Discussion thread
-- Survey page
-
+-![alt text](image-1.png)
+-![alt text](image.png)
+[alt text](image-2.png)
+![alt text](image-3.png)
+- ![alt text](image-4.png)
+- ![alt text](image-5.png)- Survey !
+![alt text](image-6.png)
 ---
 
 ## 🎥 Demo Video
 
-*Add link to demo video showing:*
+
 - Sign up flow
 - Creating a problem
 - Claiming & updating status
